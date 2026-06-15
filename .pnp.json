@@ -1,0 +1,14 @@
+{
+  "match": "(?<id>\\d{4})",
+  "leftDir": "./left_photo",
+  "rightDir": "./right_photo",
+  "coordsDir": "./target_dir",
+  "outputDir": "./pnp_output",
+  "camera": {
+    "fx": 821.9,
+    "fy": 821.4,
+    "cx": 200,
+    "cy": 112.5,
+    "distortion": [0, 0, 0, 0, 0]
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "match": "frame_(?<id>\\d{6})",
+  "leftDir": "./left_photo",
+  "rightDir": "./right_photo",
+  "coordsDir": "./target_dir",
+  "outputDir": "./my_output"
+}

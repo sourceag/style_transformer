@@ -1,0 +1,15 @@
+.omo/
+# json files,photos,output files
+Datas/
+# packages
+node_modules/
+# 平台
+Thumbs.db
+Desktop.ini
+.DS_Store
+# IDE
+.vscode/
+*.code-workspace
+# 临时文件
+*.log
+*.tmp
