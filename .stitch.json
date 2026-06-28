@@ -1,0 +1,6 @@
+{
+  "match": "(?<id>\\d{4})",
+  "leftDir": "./left_photo",
+  "rightDir": "./right_photo",
+  "outputDir": "./output"
+}
